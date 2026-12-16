@@ -2,14 +2,12 @@
   "status": "completed",
   "requested_at": "",
   "started_at": "",
-  "completed_at": "2026-12-16T08:42:08+00:00",
+  "completed_at": "2026-12-16T21:12:17+00:00",
   "last_error": "",
-  "warnings": [
-    "archive: 5 channels, 0 stored videos (UCTDc1RLIHHNjN5WlHoZwXQg: fetch_error - ReadTimeout: HTTPSConnectionPool(host='www.googleapis.com', port=443): Read timed out. (read timeout=15))"
-  ],
+  "warnings": [],
   "scope": "",
   "run_id": "",
   "run_url": "",
   "source": "workflow",
-  "updated_at": "2026-12-16T08:42:08+00:00"
+  "updated_at": "2026-12-16T21:12:17+00:00"
 }
